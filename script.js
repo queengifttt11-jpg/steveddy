@@ -196,6 +196,6 @@ hugBtn.addEventListener("click",()=>{
 
     }
 
-    alert("Makasih ya...kko bakal berusaha jadi lebih baik🤍");
+    alert(" Temenin kko bear ber proses ya.. karena kamu bos nya, Kko bear butuh km buat penyemangat kko🤍");
 
 });
